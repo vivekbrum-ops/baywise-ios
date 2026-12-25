@@ -1,30 +1,282 @@
 {
-  "sourceLanguage": "en-GB",
-  "strings": {
-    "root.title": {
-      "comment": "App name, shown on the placeholder first screen.",
-      "extractionState": "manual",
-      "localizations": {
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Baywise"
+  "sourceLanguage" : "en-GB",
+  "strings" : {
+    "map.status.loading" : {
+      "comment" : "Banner while car parks download.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Loading car parks…"
           }
         }
       }
     },
-    "root.subtitle": {
-      "comment": "Line under the app name on the placeholder first screen.",
-      "extractionState": "manual",
-      "localizations": {
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Where can I park, and what will it cost?"
+    "map.status.noLocation" : {
+      "comment" : "Banner when there is no location fix.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Can’t find your location yet"
+          }
+        }
+      }
+    },
+    "map.status.noneHere" : {
+      "comment" : "Banner when the area has no car parks in the data.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No car parks found here"
+          }
+        }
+      }
+    },
+    "map.status.outdated" : {
+      "comment" : "Banner when newer data could not be downloaded.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Showing saved car parks. They may be out of date."
+          }
+        }
+      }
+    },
+    "map.status.partlyMissing" : {
+      "comment" : "Banner when part of the area failed to download.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Some car parks couldn’t be loaded"
+          }
+        }
+      }
+    },
+    "map.status.downloadFailed" : {
+      "comment" : "Banner when nothing could be downloaded.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t download car parks. Check your connection."
+          }
+        }
+      }
+    },
+    "map.status.needsAppUpdate" : {
+      "comment" : "Banner when the data needs a newer app.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Update Baywise to get the latest car parks"
+          }
+        }
+      }
+    },
+    "map.retry" : {
+      "comment" : "Button that reloads the car parks.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Try again"
+          }
+        }
+      }
+    },
+    "map.locate" : {
+      "comment" : "VoiceOver label of the button that moves the map to the user.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show my location"
+          }
+        }
+      }
+    },
+    "map.credits" : {
+      "comment" : "VoiceOver label of the button, and title of the sheet, that show data sources.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Data credits"
+          }
+        }
+      }
+    },
+    "map.noPermission.title" : {
+      "comment" : "Title of the card when location permission is refused.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Location is off"
+          }
+        }
+      }
+    },
+    "map.noPermission.message" : {
+      "comment" : "Text of the card when location permission is refused.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turn it on in Settings to see car parks near you."
+          }
+        }
+      }
+    },
+    "map.noPermission.settings" : {
+      "comment" : "Button that opens the app’s settings.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Settings"
+          }
+        }
+      }
+    },
+    "place.unnamed" : {
+      "comment" : "Shown for a car park with no name.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Car park"
+          }
+        }
+      }
+    },
+    "place.fee.paid" : {
+      "comment" : "A car park that charges.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paid"
+          }
+        }
+      }
+    },
+    "place.fee.free" : {
+      "comment" : "A car park that does not charge.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Free"
+          }
+        }
+      }
+    },
+    "place.fee.unknown" : {
+      "comment" : "It is not known whether the car park charges.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cost not known"
+          }
+        }
+      }
+    },
+    "place.unsure" : {
+      "comment" : "Warning on a car park that is only probably open to the public.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "May not be public"
+          }
+        }
+      }
+    },
+    "place.close" : {
+      "comment" : "VoiceOver label of the button that closes the car park card.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close"
+          }
+        }
+      }
+    },
+    "credits.empty" : {
+      "comment" : "Shown in the credits sheet before any data exists.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Credits appear once car parks have downloaded."
+          }
+        }
+      }
+    },
+    "credits.done" : {
+      "comment" : "Button that closes the credits sheet.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Done"
+          }
+        }
+      }
+    },
+    "map.cluster.count" : {
+      "comment" : "VoiceOver label of a group of car park pins. %lld is how many.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en-GB" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld car park"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld car parks"
+                }
+              }
+            }
           }
         }
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.0"
 }

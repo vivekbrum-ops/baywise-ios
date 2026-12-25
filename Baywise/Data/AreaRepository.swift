@@ -20,7 +20,14 @@ enum AreaResult: Equatable, Sendable {
     case unavailable(Reason)
 }
 
-actor AreaRepository {
+protocol AreaProviding: Sendable {
+    /// What is on the phone now, without using the network.
+    func savedAreas(around point: GeoPoint) async -> AreaLoad?
+    func areas(around point: GeoPoint) async -> AreaResult
+    func credits() async -> DataCredits?
+}
+
+actor AreaRepository: AreaProviding {
     private let baseURL: URL
     private let client: any HTTPClient
     private let store: AreaStore
@@ -56,6 +63,27 @@ actor AreaRepository {
             missing: squares.filter(\.isMissing).map(\.square),
             isOutdated: index.isOutdated || squares.contains(where: \.isOutdated),
             needsAppUpdate: index.needsAppUpdate || squares.contains(where: \.needsAppUpdate)))
+    }
+
+    func savedAreas(around point: GeoPoint) -> AreaLoad? {
+        guard let index = savedIndex() else { return nil }
+        let places = index.grid.squares(around: point).flatMap { square -> [Place] in
+            guard let hash = index.areas[square.id] else { return [] }
+            let current = "\(square.id)-\(hash).json"
+            let names = [current] + store.names(for: square)
+            return names.lazy.compactMap { self.savedPlaces(named: $0) }.first ?? []
+        }
+        return AreaLoad(places: places)
+    }
+
+    func credits() -> DataCredits? {
+        guard let index = savedIndex() else { return nil }
+        let sources = (index.sources ?? [:]).sorted { $0.key < $1.key }.compactMap(\.value.credit)
+        return DataCredits(sources: sources, licence: index.licence)
+    }
+
+    private func savedIndex() -> DataIndex? {
+        store.index().flatMap { decode(DataIndex.self, from: $0.data) }
     }
 
     // MARK: Index

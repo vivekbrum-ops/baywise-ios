@@ -14,6 +14,7 @@ struct Theme: Equatable, Sendable {
         var text: Text
         var surface: Surface
         var action: Action
+        var pin: Pin
 
         struct Street: Equatable, Sendable {
             var permit, charging, noCharge, probablyFree, privateRoad, unknown: ColorToken
@@ -24,6 +25,10 @@ struct Theme: Equatable, Sendable {
         struct Surface: Equatable, Sendable {
             var background: ColorToken
         }
+        /// A car park that may not be public is drawn inverted, not just recoloured.
+        struct Pin: Equatable, Sendable {
+            var fill, glyph: ColorToken
+        }
         struct Action: Equatable, Sendable {
             var primary, onPrimary: ColorToken
         }
@@ -31,11 +36,13 @@ struct Theme: Equatable, Sendable {
 
     /// Built on the system text styles, so Dynamic Type works.
     struct Typography: Equatable, Sendable {
-        var title, body, caption: Font
+        var title, headline, body, caption: Font
     }
 
     struct Spacing: Equatable, Sendable {
         var small, medium, large: CGFloat
+        /// The smallest thing a finger can tap.
+        var target: CGFloat
     }
 
     struct Radius: Equatable, Sendable {
@@ -44,7 +51,9 @@ struct Theme: Equatable, Sendable {
 
     /// SF Symbol names.
     struct Icons: Equatable, Sendable {
-        var parking: String
+        var parking, paid, free, unknownCost, unsure, locate, credits, close, warning: String
+
+        var all: [String] { [parking, paid, free, unknownCost, unsure, locate, credits, close, warning] }
     }
 
     /// Use `animation(reduceMotion:)`, never an animation directly.

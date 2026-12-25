@@ -11,6 +11,18 @@ struct DataIndex: Decodable, Sendable {
     let grid: Grid
     /// Square ID to file hash.
     let areas: [String: String]
+    let licence: String?
+    let sources: [String: Source]?
+
+    struct Source: Decodable, Sendable {
+        let credit: String?
+    }
+}
+
+/// Who the data comes from. The licences require the app to show it.
+struct DataCredits: Equatable, Sendable {
+    let sources: [String]
+    let licence: String?
 }
 
 struct AreaFile: Decodable {

@@ -30,6 +30,7 @@ struct ThemeTests {
             (colors.text.primary, colors.surface.background),
             (colors.text.secondary, colors.surface.background),
             (colors.action.onPrimary, colors.action.primary),
+            (colors.pin.glyph, colors.pin.fill),
         ]
         for (text, background) in pairs {
             #expect(text.value(dark: dark).contrast(with: background.value(dark: dark)) >= 4.5)
@@ -48,7 +49,9 @@ struct ThemeTests {
 
     @Test(arguments: [Theme.standard, Theme.test])
     func iconsExist(theme: Theme) {
-        #expect(UIImage(systemName: theme.icons.parking) != nil)
+        for icon in theme.icons.all {
+            #expect(UIImage(systemName: icon) != nil, "\(icon)")
+        }
     }
 
     @Test func contrastOfBlackOnWhiteIs21() {

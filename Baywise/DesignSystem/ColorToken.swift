@@ -41,9 +41,10 @@ struct ColorToken: Hashable, Sendable {
 
     func value(dark isDark: Bool) -> RGB { isDark ? dark : light }
 
-    var color: Color {
-        Color(uiColor: UIColor { traits in
-            value(dark: traits.userInterfaceStyle == .dark).uiColor
-        })
+    var color: Color { Color(uiColor: uiColor) }
+
+    /// For UIKit views, such as map pins.
+    var uiColor: UIColor {
+        UIColor { traits in value(dark: traits.userInterfaceStyle == .dark).uiColor }
     }
 }

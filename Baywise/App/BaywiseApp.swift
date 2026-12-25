@@ -2,9 +2,11 @@ import SwiftUI
 
 @main
 struct BaywiseApp: App {
+    @State private var map = AppDependencies.mapViewModel()
+
     var body: some Scene {
         WindowGroup {
-            RootView()
+            MapScreen(model: map)
         }
     }
 }

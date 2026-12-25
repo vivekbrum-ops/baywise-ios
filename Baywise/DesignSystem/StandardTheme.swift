@@ -20,12 +20,20 @@ extension Theme {
             action: .init(
                 primary: ColorToken(light: 0x0B5CAD, dark: 0x7CC0FF),
                 onPrimary: ColorToken(light: 0xFFFFFF, dark: 0x00213D)
+            ),
+            pin: .init(
+                fill: ColorToken(light: 0x0B5CAD, dark: 0x7CC0FF),
+                glyph: ColorToken(light: 0xFFFFFF, dark: 0x00213D)
             )
         ),
-        typography: Typography(title: .largeTitle.bold(), body: .body, caption: .caption),
-        spacing: Spacing(small: 8, medium: 16, large: 24),
+        typography: Typography(title: .title.bold(), headline: .headline, body: .body, caption: .caption),
+        spacing: Spacing(small: 8, medium: 16, large: 24, target: 44),
         radius: Radius(control: 12, card: 20),
-        icons: Icons(parking: "parkingsign.circle.fill"),
+        icons: Icons(
+            parking: "parkingsign", paid: "sterlingsign", free: "checkmark", unknownCost: "questionmark",
+            unsure: "exclamationmark.triangle", locate: "location.fill", credits: "info.circle", close: "xmark",
+            warning: "exclamationmark.circle"
+        ),
         motion: Motion(standard: .smooth)
     )
 }
