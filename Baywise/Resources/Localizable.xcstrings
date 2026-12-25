@@ -1,0 +1,30 @@
+{
+  "sourceLanguage": "en-GB",
+  "strings": {
+    "root.title": {
+      "comment": "App name, shown on the placeholder first screen.",
+      "extractionState": "manual",
+      "localizations": {
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baywise"
+          }
+        }
+      }
+    },
+    "root.subtitle": {
+      "comment": "Line under the app name on the placeholder first screen.",
+      "extractionState": "manual",
+      "localizations": {
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where can I park, and what will it cost?"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

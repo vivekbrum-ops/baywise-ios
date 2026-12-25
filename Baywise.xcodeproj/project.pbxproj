@@ -1,0 +1,325 @@
+// !$*UTF8*$!
+{
+	"archiveVersion" = "1";
+	"classes" = {
+	};
+	"objectVersion" = "77";
+	"objects" = {
+		"BA0000000000000000000001" = {
+			"isa" = "PBXProject";
+			"attributes" = {
+				"BuildIndependentTargetsInParallel" = "1";
+				"LastUpgradeCheck" = "2630";
+			};
+			"buildConfigurationList" = "BA0000000000000000000064";
+			"developmentRegion" = "en-GB";
+			"hasScannedForEncodings" = "0";
+			"knownRegions" = (
+				"en-GB",
+				"Base",
+			);
+			"mainGroup" = "BA0000000000000000000002";
+			"minimizedProjectReferenceProxies" = "1";
+			"preferredProjectObjectVersion" = "77";
+			"productRefGroup" = "BA0000000000000000000003";
+			"projectDirPath" = "";
+			"projectRoot" = "";
+			"targets" = (
+				"BA000000000000000000000A",
+				"BA0000000000000000000014",
+			);
+		};
+		"BA0000000000000000000002" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"BA0000000000000000000004",
+				"BA0000000000000000000005",
+				"BA0000000000000000000006",
+				"BA0000000000000000000003",
+			);
+			"sourceTree" = "<group>";
+		};
+		"BA0000000000000000000003" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"BA000000000000000000000B",
+				"BA0000000000000000000015",
+			);
+			"name" = "Products";
+			"sourceTree" = "<group>";
+		};
+		"BA0000000000000000000004" = {
+			"isa" = "PBXFileSystemSynchronizedRootGroup";
+			"path" = "Baywise";
+			"sourceTree" = "<group>";
+		};
+		"BA0000000000000000000005" = {
+			"isa" = "PBXFileSystemSynchronizedRootGroup";
+			"path" = "BaywiseTests";
+			"sourceTree" = "<group>";
+		};
+		"BA0000000000000000000006" = {
+			"isa" = "PBXGroup";
+			"children" = (
+				"BA0000000000000000000007",
+				"BA0000000000000000000008",
+			);
+			"path" = "Config";
+			"sourceTree" = "<group>";
+		};
+		"BA0000000000000000000007" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.xcconfig";
+			"path" = "Base.xcconfig";
+			"sourceTree" = "<group>";
+		};
+		"BA0000000000000000000008" = {
+			"isa" = "PBXFileReference";
+			"lastKnownFileType" = "text.plist.xml";
+			"path" = "Info.plist";
+			"sourceTree" = "<group>";
+		};
+		"BA000000000000000000000B" = {
+			"isa" = "PBXFileReference";
+			"explicitFileType" = "wrapper.application";
+			"includeInIndex" = "0";
+			"path" = "Baywise.app";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"BA0000000000000000000015" = {
+			"isa" = "PBXFileReference";
+			"explicitFileType" = "wrapper.cfbundle";
+			"includeInIndex" = "0";
+			"path" = "BaywiseTests.xctest";
+			"sourceTree" = "BUILT_PRODUCTS_DIR";
+		};
+		"BA000000000000000000000C" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"BA000000000000000000000D" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"BA000000000000000000000E" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"BA000000000000000000000A" = {
+			"isa" = "PBXNativeTarget";
+			"buildConfigurationList" = "BA000000000000000000006E";
+			"buildPhases" = (
+				"BA000000000000000000000C",
+				"BA000000000000000000000D",
+				"BA000000000000000000000E",
+			);
+			"buildRules" = (
+			);
+			"dependencies" = (
+			);
+			"fileSystemSynchronizedGroups" = (
+				"BA0000000000000000000004",
+			);
+			"name" = "Baywise";
+			"productName" = "Baywise";
+			"productReference" = "BA000000000000000000000B";
+			"productType" = "com.apple.product-type.application";
+		};
+		"BA0000000000000000000016" = {
+			"isa" = "PBXSourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"BA0000000000000000000017" = {
+			"isa" = "PBXFrameworksBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"BA0000000000000000000018" = {
+			"isa" = "PBXResourcesBuildPhase";
+			"buildActionMask" = "2147483647";
+			"files" = (
+			);
+			"runOnlyForDeploymentPostprocessing" = "0";
+		};
+		"BA0000000000000000000014" = {
+			"isa" = "PBXNativeTarget";
+			"buildConfigurationList" = "BA0000000000000000000078";
+			"buildPhases" = (
+				"BA0000000000000000000016",
+				"BA0000000000000000000017",
+				"BA0000000000000000000018",
+			);
+			"buildRules" = (
+			);
+			"dependencies" = (
+				"BA000000000000000000001E",
+			);
+			"fileSystemSynchronizedGroups" = (
+				"BA0000000000000000000005",
+			);
+			"name" = "BaywiseTests";
+			"productName" = "BaywiseTests";
+			"productReference" = "BA0000000000000000000015";
+			"productType" = "com.apple.product-type.bundle.unit-test";
+		};
+		"BA000000000000000000001E" = {
+			"isa" = "PBXTargetDependency";
+			"target" = "BA000000000000000000000A";
+			"targetProxy" = "BA000000000000000000001F";
+		};
+		"BA000000000000000000001F" = {
+			"isa" = "PBXContainerItemProxy";
+			"containerPortal" = "BA0000000000000000000001";
+			"proxyType" = "1";
+			"remoteGlobalIDString" = "BA000000000000000000000A";
+			"remoteInfo" = "Baywise";
+		};
+		"BA0000000000000000000065" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"ALWAYS_SEARCH_USER_PATHS" = "NO";
+				"CLANG_ENABLE_MODULES" = "YES";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+				"IPHONEOS_DEPLOYMENT_TARGET" = "26.0";
+				"SDKROOT" = "iphoneos";
+				"SWIFT_VERSION" = "6.0";
+				"SWIFT_STRICT_CONCURRENCY" = "complete";
+				"SWIFT_DEFAULT_ACTOR_ISOLATION" = "nonisolated";
+				"TARGETED_DEVICE_FAMILY" = "1";
+				"LOCALIZATION_PREFERS_STRING_CATALOGS" = "YES";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf";
+				"ENABLE_TESTABILITY" = "YES";
+				"ONLY_ACTIVE_ARCH" = "YES";
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"SWIFT_ACTIVE_COMPILATION_CONDITIONS" = "DEBUG $(inherited)";
+				"GCC_OPTIMIZATION_LEVEL" = "0";
+			};
+			"name" = "Debug";
+		};
+		"BA0000000000000000000066" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"ALWAYS_SEARCH_USER_PATHS" = "NO";
+				"CLANG_ENABLE_MODULES" = "YES";
+				"ENABLE_USER_SCRIPT_SANDBOXING" = "YES";
+				"IPHONEOS_DEPLOYMENT_TARGET" = "26.0";
+				"SDKROOT" = "iphoneos";
+				"SWIFT_VERSION" = "6.0";
+				"SWIFT_STRICT_CONCURRENCY" = "complete";
+				"SWIFT_DEFAULT_ACTOR_ISOLATION" = "nonisolated";
+				"TARGETED_DEVICE_FAMILY" = "1";
+				"LOCALIZATION_PREFERS_STRING_CATALOGS" = "YES";
+				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+				"SWIFT_COMPILATION_MODE" = "wholemodule";
+				"VALIDATE_PRODUCT" = "YES";
+			};
+			"name" = "Release";
+		};
+		"BA0000000000000000000064" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (
+				"BA0000000000000000000065",
+				"BA0000000000000000000066",
+			);
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+		};
+		"BA000000000000000000006F" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"PRODUCT_BUNDLE_IDENTIFIER" = "co.nenelabs.baywise";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"MARKETING_VERSION" = "1.0";
+				"CURRENT_PROJECT_VERSION" = "1";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"INFOPLIST_FILE" = "Config/Info.plist";
+				"INFOPLIST_KEY_CFBundleDisplayName" = "Baywise";
+				"INFOPLIST_KEY_UILaunchScreen_Generation" = "YES";
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations" = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				"STRING_CATALOG_GENERATE_SYMBOLS" = "YES";
+				"LD_RUNPATH_SEARCH_PATHS" = "$(inherited) @executable_path/Frameworks";
+			};
+			"name" = "Debug";
+			"baseConfigurationReference" = "BA0000000000000000000007";
+		};
+		"BA0000000000000000000070" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"PRODUCT_BUNDLE_IDENTIFIER" = "co.nenelabs.baywise";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"MARKETING_VERSION" = "1.0";
+				"CURRENT_PROJECT_VERSION" = "1";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"ASSETCATALOG_COMPILER_APPICON_NAME" = "AppIcon";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"INFOPLIST_FILE" = "Config/Info.plist";
+				"INFOPLIST_KEY_CFBundleDisplayName" = "Baywise";
+				"INFOPLIST_KEY_UILaunchScreen_Generation" = "YES";
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations" = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				"STRING_CATALOG_GENERATE_SYMBOLS" = "YES";
+				"LD_RUNPATH_SEARCH_PATHS" = "$(inherited) @executable_path/Frameworks";
+			};
+			"name" = "Release";
+			"baseConfigurationReference" = "BA0000000000000000000007";
+		};
+		"BA000000000000000000006E" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (
+				"BA000000000000000000006F",
+				"BA0000000000000000000070",
+			);
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+		};
+		"BA0000000000000000000079" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"PRODUCT_BUNDLE_IDENTIFIER" = "co.nenelabs.baywise.tests";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"TEST_HOST" = "$(BUILT_PRODUCTS_DIR)/Baywise.app/Baywise";
+				"BUNDLE_LOADER" = "$(TEST_HOST)";
+			};
+			"name" = "Debug";
+		};
+		"BA000000000000000000007A" = {
+			"isa" = "XCBuildConfiguration";
+			"buildSettings" = {
+				"PRODUCT_BUNDLE_IDENTIFIER" = "co.nenelabs.baywise.tests";
+				"PRODUCT_NAME" = "$(TARGET_NAME)";
+				"GENERATE_INFOPLIST_FILE" = "YES";
+				"CODE_SIGN_STYLE" = "Automatic";
+				"TEST_HOST" = "$(BUILT_PRODUCTS_DIR)/Baywise.app/Baywise";
+				"BUNDLE_LOADER" = "$(TEST_HOST)";
+			};
+			"name" = "Release";
+		};
+		"BA0000000000000000000078" = {
+			"isa" = "XCConfigurationList";
+			"buildConfigurations" = (
+				"BA0000000000000000000079",
+				"BA000000000000000000007A",
+			);
+			"defaultConfigurationIsVisible" = "0";
+			"defaultConfigurationName" = "Release";
+		};
+	};
+	"rootObject" = "BA0000000000000000000001";
+}

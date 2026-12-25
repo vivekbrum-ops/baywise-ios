@@ -1,0 +1,2 @@
+// "$()" stops // from starting a comment.
+DATA_BASE_URL = https:/$()/baywise-a515f.web.app

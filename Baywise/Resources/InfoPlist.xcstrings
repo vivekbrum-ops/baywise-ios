@@ -1,0 +1,18 @@
+{
+  "sourceLanguage": "en-GB",
+  "strings": {
+    "CFBundleDisplayName": {
+      "comment": "App name under the Home Screen icon.",
+      "extractionState": "manual",
+      "localizations": {
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baywise"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
