@@ -20,16 +20,24 @@ extension Theme {
             action: .init(
                 primary: ColorToken(light: 0x8B1E5B, dark: 0xFFB3D9),
                 onPrimary: ColorToken(light: 0xFFFFFF, dark: 0x3D0026)
+            ),
+            pin: .init(
+                fill: ColorToken(light: 0x8B1E5B, dark: 0xFFB3D9),
+                glyph: ColorToken(light: 0xFFFFFF, dark: 0x3D0026)
             )
         ),
         typography: Typography(
             title: .system(.title, design: .serif),
+            headline: .system(.headline, design: .serif),
             body: .system(.body, design: .serif),
             caption: .system(.caption, design: .monospaced)
         ),
-        spacing: Spacing(small: 4, medium: 28, large: 48),
+        spacing: Spacing(small: 4, medium: 28, large: 48, target: 56),
         radius: Radius(control: 0, card: 4),
-        icons: Icons(parking: "car.fill"),
+        icons: Icons(
+            parking: "car.fill", paid: "banknote", free: "gift", unknownCost: "eye.slash", unsure: "lock",
+            locate: "scope", credits: "book", close: "arrow.down", warning: "bolt"
+        ),
         motion: Motion(standard: .bouncy)
     )
 }

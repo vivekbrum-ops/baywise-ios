@@ -15,18 +15,18 @@ struct AreaStore: Sendable {
     /// The saved index and when it was downloaded.
     func index() -> (data: Data, date: Date)? {
         guard let data = try? Data(contentsOf: indexURL),
-              let attributes = try? FileManager.default.attributesOfItem(atPath: indexURL.path()),
+              let attributes = try? FileManager.default.attributesOfItem(atPath: indexURL.path(percentEncoded: false)),
               let date = attributes[.modificationDate] as? Date else { return nil }
         return (data, date)
     }
 
     func saveIndex(_ data: Data, date: Date) throws {
         try write(data, to: indexURL)
-        try FileManager.default.setAttributes([.modificationDate: date], ofItemAtPath: indexURL.path())
+        try FileManager.default.setAttributes([.modificationDate: date], ofItemAtPath: indexURL.path(percentEncoded: false))
     }
 
     var savedNames: [String] {
-        ((try? FileManager.default.contentsOfDirectory(atPath: areas.path())) ?? []).sorted()
+        ((try? FileManager.default.contentsOfDirectory(atPath: areas.path(percentEncoded: false))) ?? []).sorted()
     }
 
     func area(named name: String) -> Data? {
