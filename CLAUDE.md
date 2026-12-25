@@ -72,6 +72,7 @@ The look **will be changed later**, so it must be possible by editing one place.
 - Name tokens by meaning, not look: `street.permit`, `street.charging`, `street.probablyFree`, `text.secondary`, `action.primary`. Never `blue500`.
 - Outside `DesignSystem/`: no `Color(...)`, `.blue`, hex values, `.font(.system(size:))`, or bare numbers for spacing and radius.
 - Map lines, pins and app icons use the same tokens.
+- Take design discipline from good systems such as Spotify and Airbnb: clear type hierarchy, one spacing scale, one accent colour, roomy cards. Don't copy their colours, fonts or layouts.
 - Ship one default theme with light and dark. Add a second test theme in previews, to prove that swapping works.
 
 ## UI quality
